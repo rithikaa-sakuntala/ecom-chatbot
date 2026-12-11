@@ -11,6 +11,9 @@ node_modules
 dist
 dist-ssr
 *.local
+cypress/screenshots
+cypress/videos
+cypress/downloads
 .env
 .env.*
 !.env.example

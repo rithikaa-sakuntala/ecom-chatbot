@@ -29,7 +29,10 @@ Vite proxies `/api` requests to the local support server on port 3000.
 npm test
 npm run lint
 npm run build
+npm run test:e2e
 ```
+
+`npm run test:e2e` builds the app, starts its local server on port 3000, runs the Cypress JavaScript specs headlessly, and stops the server afterward. The E2E tests use only the local app and its `/api/chat` endpoint.
 
 ## Start the built app
 
