@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#eee9df"/><stop offset="1" stop-color="#e3ded2"/></linearGradient>
+    <linearGradient id="vase" x2=".9" y2=".8"><stop stop-color="#c8b8a3"/><stop offset="1" stop-color="#9b8874"/></linearGradient>
+    <linearGradient id="ceramic" x2="1" y2="1"><stop stop-color="#e1d7c6"/><stop offset="1" stop-color="#b7a891"/></linearGradient>
+  </defs>
+  <rect width="760" height="690" fill="url(#wall)"/>
+  <path d="M0 0h255v394H0z" fill="#d8d9cd"/>
+  <path d="M30 0h8v394h-8zm196 0h8v394h-8zM0 190h255v8H0z" fill="#eee9df" opacity=".75"/>
+  <path d="M0 497h760v193H0z" fill="#bda991"/>
+  <path d="M0 496c159-29 312 18 464-2 125-16 195-30 296-9v18H0z" fill="#c8b79f"/>
+  <ellipse cx="421" cy="539" rx="183" ry="22" fill="#897760" opacity=".17"/>
+  <path d="M292 511c7-59 26-89 48-110 17-17 20-41 18-71h102c-2 30 1 54 18 71 22 21 41 51 48 110-45 38-191 38-234 0Z" fill="url(#ceramic)"/>
+  <ellipse cx="409" cy="330" rx="51" ry="13" fill="#9f907a"/>
+  <ellipse cx="409" cy="330" rx="42" ry="8" fill="#c3b39a"/>
+  <path d="M389 326c-3-62 0-110-21-156m43 158c17-69 22-102 59-139m-91 119c-31-39-58-50-80-69m110 57c37-31 59-40 95-41" fill="none" stroke="#68775f" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#77866c"><ellipse cx="360" cy="205" rx="9" ry="25" transform="rotate(-37 360 205)"/><ellipse cx="376" cy="243" rx="8" ry="23" transform="rotate(35 376 243)"/><ellipse cx="463" cy="198" rx="9" ry="26" transform="rotate(42 463 198)"/><ellipse cx="491" cy="258" rx="8" ry="26" transform="rotate(70 491 258)"/><ellipse cx="312" cy="237" rx="9" ry="23" transform="rotate(-63 312 237)"/></g>
+  <path d="M120 489c9-52 24-79 58-85 27-5 46 15 52 85-27 19-81 20-110 0Z" fill="url(#vase)"/>
+  <ellipse cx="175" cy="405" rx="22" ry="7" fill="#837362"/>
+  <ellipse cx="175" cy="405" rx="16" ry="4" fill="#c5b39b"/>
+  <path d="M540 482h144v15H540z" fill="#8f7860"/>
+  <path d="M558 469h107v13H558z" fill="#dbd2c4"/>
+  <path d="M573 451h88v18h-88z" fill="#ae9d87"/>
+  <path d="M542 495h143v8H542z" fill="#9c836b"/>
+</svg>
