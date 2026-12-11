@@ -9,6 +9,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "test": "node --test src/*.test.mjs",
+    "test:e2e:run": "cypress run",
+    "test:e2e": "npm run build && start-server-and-test start http://127.0.0.1:3000 test:e2e:run",
     "start": "node server.mjs",
     "preview": "vite preview"
   },
@@ -23,7 +25,9 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "cypress": "^16.5.1",
     "oxlint": "^1.94.0",
+    "start-server-and-test": "^3.0.13",
     "typescript": "~7.0.2",
     "vite": "^8.4.0"
   }
